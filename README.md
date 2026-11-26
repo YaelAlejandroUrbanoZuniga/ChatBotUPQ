@@ -36,6 +36,7 @@ ChatBot/
 ├── notebooks/
 │   └── entrenamiento_modelo.ipynb  # Entrenamiento y evaluación
 └── src/
+    ├── __init__.py                 # Permite importar src como paquete
     └── preprocesamiento.py         # Limpieza de texto
 ```
 

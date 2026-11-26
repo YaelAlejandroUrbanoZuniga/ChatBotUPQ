@@ -1,0 +1,41 @@
+texto,intencion,respuesta
+hola,saludo,¡Hola! Soy el asistente virtual de la Universidad Politécnica de Querétaro. ¿En qué te puedo ayudar?
+Hola!,saludo,¡Hola! Soy el asistente virtual de la Universidad Politécnica de Querétaro. ¿En qué te puedo ayudar?
+hola buenos dias,saludo,¡Hola! Soy el asistente virtual de la Universidad Politécnica de Querétaro. ¿En qué te puedo ayudar?
+Buenos días,saludo,¡Hola! Soy el asistente virtual de la Universidad Politécnica de Querétaro. ¿En qué te puedo ayudar?
+buenas tardes,saludo,¡Hola! Soy el asistente virtual de la Universidad Politécnica de Querétaro. ¿En qué te puedo ayudar?
+Buenas noches,saludo,¡Hola! Soy el asistente virtual de la Universidad Politécnica de Querétaro. ¿En qué te puedo ayudar?
+"¿Hola, hay alguien?",saludo,¡Hola! Soy el asistente virtual de la Universidad Politécnica de Querétaro. ¿En qué te puedo ayudar?
+hey,saludo,¡Hola! Soy el asistente virtual de la Universidad Politécnica de Querétaro. ¿En qué te puedo ayudar?
+Qué tal,saludo,¡Hola! Soy el asistente virtual de la Universidad Politécnica de Querétaro. ¿En qué te puedo ayudar?
+que onda,saludo,¡Hola! Soy el asistente virtual de la Universidad Politécnica de Querétaro. ¿En qué te puedo ayudar?
+"Hola, ¿cómo estás?",saludo,¡Hola! Soy el asistente virtual de la Universidad Politécnica de Querétaro. ¿En qué te puedo ayudar?
+hola como estas,saludo,¡Hola! Soy el asistente virtual de la Universidad Politécnica de Querétaro. ¿En qué te puedo ayudar?
+Saludos,saludo,¡Hola! Soy el asistente virtual de la Universidad Politécnica de Querétaro. ¿En qué te puedo ayudar?
+buen dia,saludo,¡Hola! Soy el asistente virtual de la Universidad Politécnica de Querétaro. ¿En qué te puedo ayudar?
+Holaaa,saludo,¡Hola! Soy el asistente virtual de la Universidad Politécnica de Querétaro. ¿En qué te puedo ayudar?
+hola bot,saludo,¡Hola! Soy el asistente virtual de la Universidad Politécnica de Querétaro. ¿En qué te puedo ayudar?
+"Hola, necesito ayuda",saludo,¡Hola! Soy el asistente virtual de la Universidad Politécnica de Querétaro. ¿En qué te puedo ayudar?
+buenas,saludo,¡Hola! Soy el asistente virtual de la Universidad Politécnica de Querétaro. ¿En qué te puedo ayudar?
+¿Qué hay?,saludo,¡Hola! Soy el asistente virtual de la Universidad Politécnica de Querétaro. ¿En qué te puedo ayudar?
+"hola, tengo una pregunta",saludo,¡Hola! Soy el asistente virtual de la Universidad Politécnica de Querétaro. ¿En qué te puedo ayudar?
+adiós,despedida,"¡Gracias por escribir! Si tienes otra duda sobre la UPQ, aquí estaré. ¡Hasta pronto!"
+adios,despedida,"¡Gracias por escribir! Si tienes otra duda sobre la UPQ, aquí estaré. ¡Hasta pronto!"
+Hasta luego,despedida,"¡Gracias por escribir! Si tienes otra duda sobre la UPQ, aquí estaré. ¡Hasta pronto!"
+hasta pronto,despedida,"¡Gracias por escribir! Si tienes otra duda sobre la UPQ, aquí estaré. ¡Hasta pronto!"
+Nos vemos,despedida,"¡Gracias por escribir! Si tienes otra duda sobre la UPQ, aquí estaré. ¡Hasta pronto!"
+bye,despedida,"¡Gracias por escribir! Si tienes otra duda sobre la UPQ, aquí estaré. ¡Hasta pronto!"
+"Gracias, adiós",despedida,"¡Gracias por escribir! Si tienes otra duda sobre la UPQ, aquí estaré. ¡Hasta pronto!"
+gracias por la ayuda,despedida,"¡Gracias por escribir! Si tienes otra duda sobre la UPQ, aquí estaré. ¡Hasta pronto!"
+Muchas gracias!,despedida,"¡Gracias por escribir! Si tienes otra duda sobre la UPQ, aquí estaré. ¡Hasta pronto!"
+"eso es todo, gracias",despedida,"¡Gracias por escribir! Si tienes otra duda sobre la UPQ, aquí estaré. ¡Hasta pronto!"
+Chao,despedida,"¡Gracias por escribir! Si tienes otra duda sobre la UPQ, aquí estaré. ¡Hasta pronto!"
+chau,despedida,"¡Gracias por escribir! Si tienes otra duda sobre la UPQ, aquí estaré. ¡Hasta pronto!"
+Hasta mañana,despedida,"¡Gracias por escribir! Si tienes otra duda sobre la UPQ, aquí estaré. ¡Hasta pronto!"
+"me voy, gracias",despedida,"¡Gracias por escribir! Si tienes otra duda sobre la UPQ, aquí estaré. ¡Hasta pronto!"
+Ok gracias bye,despedida,"¡Gracias por escribir! Si tienes otra duda sobre la UPQ, aquí estaré. ¡Hasta pronto!"
+¡Gracias! Nos vemos,despedida,"¡Gracias por escribir! Si tienes otra duda sobre la UPQ, aquí estaré. ¡Hasta pronto!"
+hasta la proxima,despedida,"¡Gracias por escribir! Si tienes otra duda sobre la UPQ, aquí estaré. ¡Hasta pronto!"
+"Listo, gracias",despedida,"¡Gracias por escribir! Si tienes otra duda sobre la UPQ, aquí estaré. ¡Hasta pronto!"
+ya es todo,despedida,"¡Gracias por escribir! Si tienes otra duda sobre la UPQ, aquí estaré. ¡Hasta pronto!"
+"Bye bye, gracias por todo",despedida,"¡Gracias por escribir! Si tienes otra duda sobre la UPQ, aquí estaré. ¡Hasta pronto!"
